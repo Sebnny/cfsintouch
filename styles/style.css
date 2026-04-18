@@ -1,0 +1,61 @@
+/* Layout Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    transition: background 0.3s ease;
+    background-color: #f8f9fa;
+}
+
+/* Responsive Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li { margin-left: 20px; }
+
+/* Responsive Grid (3 columns on desktop, 1 on mobile) */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px 5%;
+}
+
+.grid-item {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.grid-item:hover {
+    transform: translateY(-10px); /* Interactivity: Lift effect */
+    background: #3498db;
+    color: white;
+}
+
+/* The Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    color: white;
+}
+
+/* Dark Mode Overrides */
+body.dark-mode { background: #121212; color: white; }
+.dark-mode .navbar { background: #1f1f1f; }
+.dark-mode .grid-item { background: #1f1f1f; color: white; }
